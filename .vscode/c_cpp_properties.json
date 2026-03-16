@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "D:/MinGW-64/mingw64/include/**",
+                "D:/MinGW-64/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/**"
+            ],
+            "compilerPath": "D:/MinGW-64/mingw64/bin/gcc.exe",
+            "cStandard": "c99",
+            "cppStandard": "c++11",
+            "intelliSenseMode": "windows-gcc-x64",
+            "compilerArgs": [],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/**",
+                    "D:/MinGW-64/mingw64/include/**",
+                    "D:/MinGW-64/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/**"
+                ],
+                "limitSymbolsToIncludedHeaders": true,
+                "databaseFilename": ""
+            }
+        }
+    ],
+    "version": 4
+}
